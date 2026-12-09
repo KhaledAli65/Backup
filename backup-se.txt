@@ -1,8 +1,8 @@
 =======Welcome======= https://khaledali.com
 ###KhaledAli_NovalerSE_Cloud### https://khaledali.com
 =====||||KhaledAli_Backup||||===== https://khaledali.com 
-01_HDSatelite_0.8.0_Exclusive_05_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/01_HDSatelite-0.8.0-novalerse_05122026.zip
-02_Openatv_8.0.1_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/02_openatv-8.0.1-novaler4kse-26112026.zip
+01_Openatv_8.1.beta_09_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openatv-8.1.0~beta-novaler4kse-09122026.zip
+02_HDSatelite_0.8.0_Exclusive_05_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/02_HDSatelite-0.8.0-novalerse_05122026.zip
 03_Egami_11.0_R23_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/03_egami-11.0-r23-novaler4kse-26112026.zip
 04_OpenPli_9.2_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/04_openpli-9.2-release-multiboxse-26112026.zip
 05_OpenPli_scarthgap_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/05_openpli-scarthgap-multiboxse-26112026.zip
