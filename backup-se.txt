@@ -1,11 +1,11 @@
 =======Welcome======= https://khaledali.com
 ###KhaledAli_NovalerSE_Cloud### https://khaledali.com
 =====||||KhaledAli_Backup||||===== https://khaledali.com 
-01_Openatv_8.1.beta_09_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openatv-8.1.0.beta-novaler4kse-09122026.zip
-02_HDSatelite_0.8.0_Exclusive_05_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/02_HDSatelite-0.8.0-novalerse_05122026.zip
-03_Egami_11.0_R23_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/03_egami-11.0-r23-novaler4kse-26112026.zip
-04_OpenPli_9.2_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/04_openpli-9.2-release-multiboxse-26112026.zip
-05_OpenPli_scarthgap_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/05_openpli-scarthgap-multiboxse-26112026.zip
+01_OpenPli_10.0_14_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openpli-10.0-multiboxse-14122026.zip
+02_Openatv_8.1.beta_09_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/02_openatv-8.1.0.beta-novaler4kse-09122026.zip
+03_HDSatelite_0.8.0_Exclusive_05_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/03_HDSatelite-0.8.0-novalerse_05122026.zip
+04_Egami_11.0_R23_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/04_egami-11.0-r23-novaler4kse-26112026.zip
+05_OpenPli_9.2_26_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/05_openpli-9.2-release-multiboxse-26112026.zip
 06_OpenSPA_8.7.003_10_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/06_openspa-8.7.003-novalerse-10112026.zip
 07_Openbh_6.0.005_06_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/07_OpenBh-6.0-multiboxse_06112026.zip
 08_OpenVIX_6.9.006_06_11_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/08_OpenViX-6.9-multiboxse_06112026.zip
