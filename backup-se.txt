@@ -1,9 +1,9 @@
 =======Welcome======= https://khaledali.com
 ###KhaledAli_NovalerSE_Cloud### https://khaledali.com
 =====||||KhaledAli_Backup||||===== https://khaledali.com 
-01_Gliton_beta_1.0_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/galiton-beta1-multiboxse_29122026.zip
-02_HDSatelite_0.8.2_AI_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/hdsatelit-0.8.2-novaler4kse-29122026.zip
-03_SkyBlue_OS_1.0_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/SkyBlue-OS-1.0-novaler4kse-29122026.zip
+01_SkyBlue_OS_1.0_31_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/SkyBlue_OS-1.0-novaler4kse-31122026.zip
+02_Gliton_beta_1.0_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/galiton-beta1-multiboxse_29122026.zip
+03_HDSatelite_0.8.2_AI_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/hdsatelit-0.8.2-novaler4kse-29122026.zip
 04_PurE2_7.6_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/Pure2_7.6-novalerse_29122026.zip
 05_Openatv_8.0.1_29_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/OpenATV-8.0.1-novaler4kse-29122026.zip
 06_Openbh_6.0.005_15_12_2026 https://gh-proxy.com/https://github.com/KhaledAli65/books/releases/download/Novalerse/openbh-6.0.005-novaler4kse_15122026.zip
